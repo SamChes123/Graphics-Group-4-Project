@@ -12,6 +12,8 @@ I looked around online for inspiration on different types of bar tables and sett
 
 The tabletop would be a square, supported by a single central column atop 4 curved feet. I decided I wanted it to have a glass top and a metal band surrounding the wooden part of the tabletop as well as an intricate design portion on the pillar to column to make it more visually appealling.
 
+During the design process I used some generic wood textures in order to get a better feel for the model whilst I design its geometry but had not yet finalised the materials, these can be seen in any early version images.
+
 ## Methodology
 
 ### Geometry
